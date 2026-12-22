@@ -55,7 +55,7 @@ class ClubScreens(private val activity: MainActivity) {
             gravity = Gravity.CENTER_VERTICAL
             background = GradientDrawable(
                 GradientDrawable.Orientation.LEFT_RIGHT,
-                intArrayOf(0xfffbe9ed.toInt(), Ui.PANEL)
+                intArrayOf(0xff381a22.toInt(), Ui.PANEL)
             ).apply {
                 cornerRadius = ui.dp(15).toFloat()
                 setStroke(ui.dp(1), Ui.LINE)
@@ -105,7 +105,7 @@ class ClubScreens(private val activity: MainActivity) {
                 val selected = pick == prediction
                 button.isSelected = selected
                 button.background = surface(
-                    if (selected) 0xfffbe9ed.toInt() else Ui.PANEL,
+                    if (selected) 0xff381a22.toInt() else Ui.PANEL,
                     11,
                     if (selected) Ui.RED else Ui.LINE
                 )
@@ -234,7 +234,7 @@ class ClubScreens(private val activity: MainActivity) {
         val header = card().apply {
             val identity = ui.row().apply { gravity = Gravity.CENTER_VERTICAL }
             identity.addView(
-                ui.text(displayName.take(1).uppercase(Locale.US), 22f, Ui.BG, bold = true).apply {
+                ui.text(displayName.take(1).uppercase(Locale.US), 22f, Ui.INK, bold = true).apply {
                     gravity = Gravity.CENTER
                     background = ui.rounded(Ui.RED_DARK, 14)
                     importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
@@ -403,7 +403,7 @@ class ClubScreens(private val activity: MainActivity) {
         }
 
     private fun surface(fill: Int, radius: Int, border: Int) =
-        RippleDrawable(ColorStateList.valueOf(0x2417171a), ui.rounded(fill, radius, border), null)
+        RippleDrawable(ColorStateList.valueOf(0x24f6f1f1), ui.rounded(fill, radius, border), null)
 
     private fun View.pad(left: Int, top: Int, right: Int, bottom: Int) {
         setPadding(ui.dp(left), ui.dp(top), ui.dp(right), ui.dp(bottom))
