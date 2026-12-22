@@ -1,13 +1,13 @@
 <resources>
-    <style name="Theme.OlimpDash" parent="Theme.MaterialComponents.Light.NoActionBar">
+    <style name="Theme.OlimpDash" parent="Theme.MaterialComponents.NoActionBar">
         <item name="colorPrimary">#FF444C</item>
         <item name="colorPrimaryVariant">#A51B29</item>
-        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorOnPrimary">#0D0D10</item>
         <item name="colorSecondary">#FF444C</item>
-        <item name="colorOnSecondary">#FFFFFF</item>
-        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="colorOnSecondary">#0D0D10</item>
+        <item name="android:windowBackground">#0D0D10</item>
         <item name="android:colorAccent">#FF444C</item>
-        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightStatusBar">false</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
     </style>
