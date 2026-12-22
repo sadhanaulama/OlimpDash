@@ -297,7 +297,7 @@ class ScoresScreens(private val activity: MainActivity) {
             importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
         }, FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT))
         addView(View(activity).apply {
-            background = GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT, intArrayOf(0xf1ffffff.toInt(), 0xcaffffff.toInt(), 0x00ffffff))
+            background = GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT, intArrayOf(0xf50d0d10.toInt(), 0x9c0d0d10.toInt(), 0x000d0d10))
         }, FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT))
         addView(ui.column().apply {
             gravity = Gravity.CENTER_VERTICAL
@@ -326,7 +326,7 @@ class ScoresScreens(private val activity: MainActivity) {
         top.addView(ui.text(status(fixture), 10f, if (fixture.isLive) Ui.RED else Ui.MUTED, bold = true).apply {
             gravity = Gravity.CENTER
             setPadding(ui.dp(7), 0, ui.dp(7), 0)
-            background = ui.rounded(if (fixture.isLive) 0xfffbe9ed.toInt() else Ui.PANEL_ALT, 6)
+            background = ui.rounded(if (fixture.isLive) 0xff381d26.toInt() else Ui.PANEL_ALT, 6)
         }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, ui.dp(21)))
         card.addView(top, block(23, bottom = 4))
         card.addView(teamRow(fixture.homeName, fixture.homeLogo, fixture.homeGoals, fixture.isLive), block(28))
@@ -446,7 +446,7 @@ class ScoresScreens(private val activity: MainActivity) {
     private fun progress(label: String): View = ui.column().apply {
         gravity = Gravity.CENTER
         setPadding(ui.dp(16), ui.dp(30), ui.dp(16), ui.dp(30))
-        addView(ProgressBar(activity).apply { indeterminateTintList = ColorStateList.valueOf(android.graphics.Color.BLACK) }, LinearLayout.LayoutParams(ui.dp(26), ui.dp(26)))
+        addView(ProgressBar(activity).apply { indeterminateTintList = ColorStateList.valueOf(Ui.RED) }, LinearLayout.LayoutParams(ui.dp(26), ui.dp(26)))
         addView(ui.text(label, 13f, Ui.MUTED).apply {
             setPadding(0, ui.dp(10), 0, 0)
             gravity = Gravity.CENTER
