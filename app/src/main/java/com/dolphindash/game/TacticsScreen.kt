@@ -148,7 +148,7 @@ class TacticsScreen(private val activity: MainActivity) {
         }, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
         hero.addView(View(activity).apply {
             background = GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT,
-                intArrayOf(0xfaffffff.toInt(), 0xe0ffffff.toInt(), 0x17ffffff))
+                intArrayOf(0xfa0d0d10.toInt(), 0xcc0d0d10.toInt(), 0x180d0d10))
         }, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
         val copy = ui.column().apply {
             setPadding(ui.dp(16), 0, ui.dp(4), ui.dp(14))
@@ -288,7 +288,7 @@ class TacticsScreen(private val activity: MainActivity) {
     }
 
     private fun clickableSurface(fill: Int, radius: Int, stroke: Int) =
-        RippleDrawable(ColorStateList.valueOf(0x2417171a), ui.rounded(fill, radius, stroke), null)
+        RippleDrawable(ColorStateList.valueOf(0x24f6f1f1), ui.rounded(fill, radius, stroke), null)
 
     private fun LinearLayout.space(height: Int) {
         addView(View(activity), LinearLayout.LayoutParams(1, ui.dp(height)))
@@ -296,7 +296,7 @@ class TacticsScreen(private val activity: MainActivity) {
 
     companion object {
         private const val SOLVED_DRILLS = "solved_drills"
-        private const val SELECTED = 0xfffbe9ed.toInt()
+        private const val SELECTED = 0xff381a22.toInt()
     }
 }
 
