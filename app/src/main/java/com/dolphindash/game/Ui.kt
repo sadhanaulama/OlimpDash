@@ -46,13 +46,13 @@ class Ui(val context: Context) {
     }
 
     companion object {
-        const val BG = 0xffffffff.toInt()
-        const val PANEL = 0xfff6f6f7.toInt()
-        const val PANEL_ALT = 0xffededf0.toInt()
-        const val INK = 0xff17171a.toInt()
-        const val MUTED = 0xff55545f.toInt()
-        const val RED = 0xffb71b33.toInt()
-        const val LINE = 0xffd9d8de.toInt()
+        const val BG = 0xff0d0d10.toInt()
+        const val PANEL = 0xff18171c.toInt()
+        const val PANEL_ALT = 0xff211e24.toInt()
+        const val INK = 0xfff6f1f1.toInt()
+        const val MUTED = 0xffb5aaad.toInt()
+        const val RED = 0xffff444c.toInt()
+        const val LINE = 0xff322c33.toInt()
         const val RED_DARK = 0xffa51b29.toInt()
     }
 }
