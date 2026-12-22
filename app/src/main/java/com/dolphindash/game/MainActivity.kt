@@ -81,7 +81,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun enterImmersiveMode() {
         WindowCompat.getInsetsController(window, window.decorView).apply {
-            isAppearanceLightStatusBars = true
+            isAppearanceLightStatusBars = false
             isAppearanceLightNavigationBars = false
             systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
             hide(WindowInsetsCompat.Type.statusBars() or WindowInsetsCompat.Type.navigationBars())
@@ -146,7 +146,7 @@ class MainActivity : AppCompatActivity() {
                 setOnClickListener { select(item) }
             }
             val tile = FrameLayout(this).apply {
-                if (active) background = ui.rounded(0xfff9e9ed.toInt(), 10)
+                if (active) background = ui.rounded(0xff321c23.toInt(), 10)
                 addView(TabIcon(item, tint), FrameLayout.LayoutParams(ui.dp(22), ui.dp(22), Gravity.CENTER))
             }
             button.addView(tile, LinearLayout.LayoutParams(ui.dp(43), ui.dp(29)))
